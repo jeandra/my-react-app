@@ -22,14 +22,6 @@ Aplikasi web untuk membuat dan mengelola post secara sederhana. Frontend ini dib
 - Zustand
 - CodeIgniter 4 REST API
 
-## Preview
-
-Aplikasi tersedia di:
-
-https://my-react-app-jeandra.vercel.app
-
-![App Preview](./public/assets/1.png)
-
 ## Menjalankan secara lokal
 
 ### Persyaratan
